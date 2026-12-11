@@ -14,7 +14,7 @@ redirect_from:
 
 Peilin (Leo) Chen is a Ph.D. candidate in the <a href="https://engineering.virginia.edu/department/electrical-and-computer-engineering">Electrical and Computer Engineering Department</a> at the University of Virginia (UVA), advised by Prof. <a href="https://engineering.virginia.edu/faculty/xiaoxuan-yang">Xiaoxuan Yang</a>. His research focuses on designing energy-efficient algorithms, architectures, and systems for emerging AI workloads, including CNNs, LLMs, and neuromorphic deep learning models. 
 
-Prior to UVA, he earned his B.E. degree in Integrated Circuit Design and Integration System from Xidian University in 2024. <!--During his undergraduate, he worked on designing the 64-bit pipeline RISC-V processor.-->
+He received his M.E. degree in Electrical Engineering from the University of Virginia in 2026 and his B.E. degree in Integrated Circuit Design and Integration System from Xidian University in 2024. <!--During his undergraduate, he worked on designing the 64-bit pipeline RISC-V processor.-->
 
 </div>
 

@@ -151,11 +151,6 @@ Local Online SNN Training with INT4 Precision" is selected as one of the ACM/IEE
       IEEE Transactions on Very Large Scale Integration (VLSI) Systems (TVLSI), 2026.
     </div>
 
-    <div class="paper-award">
-      <i class="fas fa-award"></i>
-      Special Session
-    </div>
-
     <div class="paper-links">
       [<a href="">paper</a>]
       &nbsp;

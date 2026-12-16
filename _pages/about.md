@@ -30,6 +30,13 @@ He received his M.E. degree in Electrical Engineering from the University of Vir
     </div>
   </div>
 
+  <div class="news-row">
+    <div class="news-date">Dec 2026</div>
+    <div class="news-text">
+      One first-authored paper has been accepted as a Regular Paper in IEEE Transactions on Very Large Scale Integration (VLSI) Systems (TVLSI) 🎉!
+    </div>
+  </div>
+
 <div class="news-row">
     <div class="news-date">Nov 2026</div>
     <div class="news-text">

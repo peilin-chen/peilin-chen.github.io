@@ -138,6 +138,47 @@ Local Online SNN Training with INT4 Precision" is selected as one of the ACM/IEE
   <div class="publication-content">
 
     <div class="paper-title">
+      <a href="">
+        A Dual-Parallel Neuromorphic Accelerator for Energy-Efficient Online Learning
+      </a>
+    </div>
+
+    <div class="paper-authors">
+      <strong>Peilin Chen</strong> and Xiaoxuan Yang
+    </div>
+
+    <div class="paper-venue">
+      IEEE Transactions on Very Large Scale Integration (VLSI) Systems (TVLSI), 2026.
+    </div>
+
+    <div class="paper-award">
+      <i class="fas fa-award"></i>
+      Special Session
+    </div>
+
+    <div class="paper-links">
+      [<a href="">paper</a>]
+      &nbsp;
+      [<a href="https://github.com/peilin-chen/SpikON">code</a>]
+    </div>
+
+  </div>
+
+  <div class="publication-thumbnail">
+    <img src="/images/tvlsi_spikon.png" alt="tvlsi_spikon">
+  </div>
+
+</div>
+
+<!-- =========================================================
+     Lonic
+     ========================================================= -->
+
+<div class="publication-item">
+
+  <div class="publication-content">
+
+    <div class="paper-title">
       <a href="https://arxiv.org/abs/2608.12500">
         Lonic: Algorithm-Hardware Co-Design for Energy-Efficient Fully Local Online SNN Training with INT4 Precision
       </a>

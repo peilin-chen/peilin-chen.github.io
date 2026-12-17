@@ -217,7 +217,7 @@ Local Online SNN Training with INT4 Precision" is selected as one of the ACM/IEE
   <div class="publication-content">
 
     <div class="paper-title">
-      <a href="https://arxiv.org/abs/2606.30926">
+      <a href="https://dl.acm.org/doi/abs/10.1145/3816440.3818553">
         SpikON: A Dual-Parallel and Efficient Accelerator for Online Spiking Neural Networks Learning
       </a>
     </div>
@@ -237,7 +237,7 @@ Local Online SNN Training with INT4 Precision" is selected as one of the ACM/IEE
     </div>
 
     <div class="paper-links">
-      [<a href="https://arxiv.org/abs/2606.30926">paper</a>]
+      [<a href="https://dl.acm.org/doi/abs/10.1145/3816440.3818553">paper</a>]
       &nbsp;
       [<a href="https://github.com/peilin-chen/SpikON">code</a>]
     </div>
